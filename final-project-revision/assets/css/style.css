@@ -1,3 +1,12 @@
+:root {
+    
+}
+
+button {
+    position: absolute;
+    right: 5vw;
+}
+
 html {
     scroll-behavior: smooth;
 }
@@ -96,7 +105,7 @@ aside {
     grid-area: sidebar;
     padding-left: 20px;
     padding-right: 50px;
-    background-color: #c6c6c6;
+    background-color: rgba(198,198,198,0.5);
 }
 
 aside nav ul {
