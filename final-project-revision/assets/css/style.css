@@ -13,16 +13,10 @@
     --hoverbg: #D23369;
     --hovertxt: black;
     --hoversignal: white;
+    --inverttxt: white;
     --footertxt: white;
     --footerhvr: black;
 }
-
-/*
-background-color: #D96343;
-background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25' viewBox='0 0 100 60'%3E%3Cg %3E%3Crect fill='%23D96343' width='11' height='11'/%3E%3Crect fill='%23da6442' x='10' width='11' height='11'/%3E%3Crect fill='%23db6542' y='10' width='11' height='11'/%3E%3Crect fill='%23dc6741' x='20' width='11' height='11'/%3E%3Crect fill='%23dd6841' x='10' y='10' width='11' height='11'/%3E%3Crect fill='%23de6940' y='20' width='11' height='11'/%3E%3Crect fill='%23df6b40' x='30' width='11' height='11'/%3E%3Crect fill='%23e06c3f' x='20' y='10' width='11' height='11'/%3E%3Crect fill='%23e16d3e' x='10' y='20' width='11' height='11'/%3E%3Crect fill='%23e26e3e' y='30' width='11' height='11'/%3E%3Crect fill='%23e3703d' x='40' width='11' height='11'/%3E%3Crect fill='%23e4713c' x='30' y='10' width='11' height='11'/%3E%3Crect fill='%23e5723c' x='20' y='20' width='11' height='11'/%3E%3Crect fill='%23e6743b' x='10' y='30' width='11' height='11'/%3E%3Crect fill='%23e7753a' y='40' width='11' height='11'/%3E%3Crect fill='%23e8773a' x='50' width='11' height='11'/%3E%3Crect fill='%23e87839' x='40' y='10' width='11' height='11'/%3E%3Crect fill='%23e97938' x='30' y='20' width='11' height='11'/%3E%3Crect fill='%23ea7b37' x='20' y='30' width='11' height='11'/%3E%3Crect fill='%23eb7c37' x='10' y='40' width='11' height='11'/%3E%3Crect fill='%23eb7e36' y='50' width='11' height='11'/%3E%3Crect fill='%23ec7f35' x='60' width='11' height='11'/%3E%3Crect fill='%23ed8034' x='50' y='10' width='11' height='11'/%3E%3Crect fill='%23ee8233' x='40' y='20' width='11' height='11'/%3E%3Crect fill='%23ee8333' x='30' y='30' width='11' height='11'/%3E%3Crect fill='%23ef8532' x='20' y='40' width='11' height='11'/%3E%3Crect fill='%23f08631' x='10' y='50' width='11' height='11'/%3E%3Crect fill='%23f08830' x='70' width='11' height='11'/%3E%3Crect fill='%23f1892f' x='60' y='10' width='11' height='11'/%3E%3Crect fill='%23f18b2e' x='50' y='20' width='11' height='11'/%3E%3Crect fill='%23f28c2d' x='40' y='30' width='11' height='11'/%3E%3Crect fill='%23f28e2c' x='30' y='40' width='11' height='11'/%3E%3Crect fill='%23f38f2b' x='20' y='50' width='11' height='11'/%3E%3Crect fill='%23f3912a' x='80' width='11' height='11'/%3E%3Crect fill='%23f49329' x='70' y='10' width='11' height='11'/%3E%3Crect fill='%23f49428' x='60' y='20' width='11' height='11'/%3E%3Crect fill='%23f59627' x='50' y='30' width='11' height='11'/%3E%3Crect fill='%23f59726' x='40' y='40' width='11' height='11'/%3E%3Crect fill='%23f59925' x='30' y='50' width='11' height='11'/%3E%3Crect fill='%23f69a24' x='90' width='11' height='11'/%3E%3Crect fill='%23f69c23' x='80' y='10' width='11' height='11'/%3E%3Crect fill='%23f69d22' x='70' y='20' width='11' height='11'/%3E%3Crect fill='%23f79f21' x='60' y='30' width='11' height='11'/%3E%3Crect fill='%23f7a11f' x='50' y='40' width='11' height='11'/%3E%3Crect fill='%23f7a21e' x='40' y='50' width='11' height='11'/%3E%3Crect fill='%23f7a41d' x='90' y='10' width='11' height='11'/%3E%3Crect fill='%23f8a61c' x='80' y='20' width='11' height='11'/%3E%3Crect fill='%23f8a71a' x='70' y='30' width='11' height='11'/%3E%3Crect fill='%23f8a919' x='60' y='40' width='11' height='11'/%3E%3Crect fill='%23f8aa17' x='50' y='50' width='11' height='11'/%3E%3Crect fill='%23f8ac16' x='90' y='20' width='11' height='11'/%3E%3Crect fill='%23f8ae14' x='80' y='30' width='11' height='11'/%3E%3Crect fill='%23f8af13' x='70' y='40' width='11' height='11'/%3E%3Crect fill='%23f8b111' x='60' y='50' width='11' height='11'/%3E%3Crect fill='%23f8b30f' x='90' y='30' width='11' height='11'/%3E%3Crect fill='%23f8b40d' x='80' y='40' width='11' height='11'/%3E%3Crect fill='%23f8b60b' x='70' y='50' width='11' height='11'/%3E%3Crect fill='%23f8b808' x='90' y='40' width='11' height='11'/%3E%3Crect fill='%23f8b906' x='80' y='50' width='11' height='11'/%3E%3Crect fill='%23F8BB04' x='90' y='50' width='11' height='11'/%3E%3C/g%3E%3C/svg%3E");
-background-attachment: fixed;
-background-size: cover;
-*/
 
 :root[data-theme="dark"] {
     --fgcolor: #ffffff;
@@ -39,6 +33,7 @@ background-size: cover;
     --hoverbg: teal;
     --hovertxt: white;
     --hoversignal: black;
+    --inverttxt: black;
     --footertxt: black;
     --footerhvr: white;
 }
