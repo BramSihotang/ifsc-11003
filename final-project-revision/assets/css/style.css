@@ -44,7 +44,7 @@
     border: 2px solid var(--bgcolor);
     border-radius: 50px;
     cursor: pointer;
-    color: var(--bgcolor);
+    color: var(--inverttxt);
     background-color: var(--fgcolor);
 }
 
@@ -98,7 +98,7 @@ header.primary {
     text-align: center;
     background-color: var(--header);
     background-image: var(--headimg);    
-    color: var(--bgcolor);
+    color: var(--inverttxt);
     padding: 25px;
     grid-area: header;
 }
@@ -175,7 +175,7 @@ table {
 }
 
 thead {
-    color: var(--bgcolor);
+    color: var(--inverttxt);
     background-color: var(--headtxt);
     border: 1.5px solid var(--headtxt);
 }
