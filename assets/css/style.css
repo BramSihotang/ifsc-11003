@@ -1,0 +1,56 @@
+body {
+    font-family: "Roboto Slab", serif;
+    margin: 0;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(4, 25%);
+    grid-template-areas: 
+    "header header header header"
+    "links enhancement enhancement enhancement"
+    "links enhancement enhancement enhancement"
+    "links enhancement enhancement enhancement"
+    "footer footer footer footer";
+}
+
+header.primary {
+    text-align: center;
+    grid-area: header;
+    background-color: lime;
+}
+
+footer.primary {
+    text-align: center;
+    grid-area: footer;
+    background-color: gold;
+    padding-bottom: 25px;
+}
+
+footer.primary a {
+    color: black;
+}
+
+section#links {
+    grid-area: links;
+    background-color: blue;
+}
+
+section#links ul li {
+    color: white;
+}
+
+section#links ul li a {
+    color: white;
+}
+
+section#enhancement {
+    grid-area: enhancement;
+    background-color: red;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+section#enhancement a {
+    color: lightgray;
+}
