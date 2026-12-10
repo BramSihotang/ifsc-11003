@@ -49,6 +49,12 @@
     background-color: var(--fgcolor);
 }
 
+#theme-toggle:hover {
+    border: 2px solid var(--fgcolor);
+    background-color: var(--bgcolor);
+    color: var(--fgcolor);
+}
+
 html {
     scroll-behavior: smooth;
 }
