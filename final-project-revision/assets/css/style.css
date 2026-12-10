@@ -18,6 +18,7 @@
     --footerhvr: black;
 }
 
+/*AI helped me modify some of svg code (particularly adding preserveAspectRatio='none')*/
 :root[data-theme="dark"] {
     --fgcolor: #ffffff;
     --bgcolor: #000000;
